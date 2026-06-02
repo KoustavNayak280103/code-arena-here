@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: code-arena
+    env: docker
+    plan: starter
+    autoDeploy: true
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
